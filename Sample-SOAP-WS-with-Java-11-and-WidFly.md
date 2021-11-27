@@ -1,0 +1,1 @@
+This is a sample with Java 11 (Maven) and Widfly, based in Maven tech; take it for your help
